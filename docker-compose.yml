@@ -1,0 +1,6 @@
+services:
+  book-api:
+    build: .
+    container_name: assignment3-container
+    ports:
+      - "8081:8080"

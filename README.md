@@ -4,6 +4,7 @@
 - Controller: `BookController`
 - Service: `BookService` / `BookServiceImpl`
 - Repository: `BookRepository` / `InMemoryBookRepository`
+- Model: `Book`
 
 ## Run with Docker
 ```bash

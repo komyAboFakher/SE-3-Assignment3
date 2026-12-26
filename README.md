@@ -6,6 +6,8 @@
 - Repository: `BookRepository` / `InMemoryBookRepository`
 - Model: `Book`
 
+## Photos in the root
+
 ## Run with Docker
 ```bash
 docker compose up --build
